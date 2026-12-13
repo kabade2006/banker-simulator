@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn | BankerSim</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a href="index.html" class="logo">BANKER<span>SIM</span></a>
+  <nav class="nav-links" aria-label="Main navigation">
+    <a href="index.html" data-page="home">Home</a>
+    <a href="learn.html" data-page="learn">Learn</a>
+    <a href="simulator.html" data-page="simulator">Simulator</a>
+    <a href="results.html" data-page="results">Results</a>
+    <a href="trace.html" data-page="trace">Execution Trace</a>
+  </nav>
+</header>
+<main>
+<section class="section content-section">
+  <div class="section-heading">
+    <p class="eyebrow">01 · LEARN</p>
+    <h1>What is Banker's Algorithm?</h1>
+    <p>Banker's Algorithm is a deadlock-avoidance algorithm used by an operating system to decide whether a resource allocation keeps the system in a safe state.</p>
+  </div>
+  <div class="info-grid">
+    <article class="info-card">
+      <span class="number">01</span>
+      <h3>Allocation</h3>
+      <p>Resources currently allocated to each process.</p>
+    </article>
+    <article class="info-card">
+      <span class="number">02</span>
+      <h3>Maximum</h3>
+      <p>Maximum resources each process may need.</p>
+    </article>
+    <article class="info-card">
+      <span class="number">03</span>
+      <h3>Need</h3>
+      <p>Remaining resources required by each process.</p>
+    </article>
+    <article class="info-card">
+      <span class="number">04</span>
+      <h3>Available</h3>
+      <p>Resources currently available in the system.</p>
+    </article>
+  </div>
+  <div class="formula-card">
+    <p class="eyebrow">IMPORTANT FORMULA</p>
+    <h3>Need = Maximum − Allocation</h3>
+    <p>The simulator calculates the Need matrix automatically.</p>
+  </div>
+  <div class="steps">
+    <article class="step-card">
+      <h3>Step 1 — Calculate Need</h3>
+      <p>Subtract each Allocation value from the corresponding Maximum value.</p>
+    </article>
+    <article class="step-card">
+      <h3>Step 2 — Initialize Work</h3>
+      <p>Set Work equal to Available. Initially, all processes are unfinished.</p>
+    </article>
+    <article class="step-card">
+      <h3>Step 3 — Find a process</h3>
+      <p>Find an unfinished process whose Need is less than or equal to Work for every resource type.</p>
+    </article>
+    <article class="step-card">
+      <h3>Step 4 — Release resources</h3>
+      <p>After that process finishes, add its Allocation to Work and mark the process finished.</p>
+    </article>
+    <article class="step-card">
+      <h3>Step 5 — Decide the state</h3>
+      <p>If every process finishes, the system is SAFE. If no more process can finish while some remain unfinished, the system is UNSAFE.</p>
+    </article>
+  </div>
+  <div class="hero-buttons">
+    <a href="simulator.html" class="primary-btn">Try the Simulator →</a>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="footer-logo">BANKER<span>SIM</span></div>
+  <p>Interactive Banker's Algorithm Simulator · Operating Systems</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

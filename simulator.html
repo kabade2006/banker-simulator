@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulator | BankerSim</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a href="index.html" class="logo">BANKER<span>SIM</span></a>
+  <nav class="nav-links" aria-label="Main navigation">
+    <a href="index.html" data-page="home">Home</a>
+    <a href="learn.html" data-page="learn">Learn</a>
+    <a href="simulator.html" data-page="simulator">Simulator</a>
+    <a href="results.html" data-page="results">Results</a>
+    <a href="trace.html" data-page="trace">Execution Trace</a>
+  </nav>
+</header>
+<main>
+<section class="section content-section">
+  <div class="section-heading">
+    <p class="eyebrow">02 · INTERACTIVE LABORATORY</p>
+    <h1>Resource Allocation Simulator</h1>
+    <p>Change all values directly on this page. Update the table when you change the number of processes or resource types, then run the safety algorithm.</p>
+  </div>
+  <div class="control-panel">
+    <div class="control-group">
+      <label for="processCount">Number of Processes</label>
+      <input id="processCount" type="number" min="1" max="10" value="5">
+    </div>
+    <div class="control-group">
+      <label for="resourceCount">Number of Resource Types</label>
+      <input id="resourceCount" type="number" min="1" max="8" value="3">
+    </div>
+    <button id="updateDimensions" class="secondary-btn" type="button">Update Table</button>
+  </div>
+  <div class="table-card">
+    <div class="table-heading">
+      <div><p class="eyebrow">RESOURCE MATRIX</p><h3>Allocation Matrix</h3></div>
+      <span class="table-note">Editable values</span>
+    </div>
+    <div class="table-scroll"><table id="allocationTable"></table></div>
+  </div>
+  <div class="table-card">
+    <div class="table-heading">
+      <div><p class="eyebrow">RESOURCE MATRIX</p><h3>Maximum Matrix</h3></div>
+      <span class="table-note">Editable values</span>
+    </div>
+    <div class="table-scroll"><table id="maximumTable"></table></div>
+  </div>
+  <div class="table-card">
+    <div class="table-heading">
+      <div><p class="eyebrow">AVAILABLE RESOURCES</p><h3>Available Vector</h3></div>
+      <span class="table-note">Editable values</span>
+    </div>
+    <div class="table-scroll"><table id="availableTable"></table></div>
+  </div>
+  <div class="simulator-actions">
+    <button id="runButton" class="primary-btn" type="button">Run Safety Algorithm →</button>
+    <button id="exampleButton" class="secondary-btn" type="button">Load Example</button>
+    <button id="resetButton" class="secondary-btn" type="button">Reset</button>
+  </div>
+  <p id="inputMessage" class="message" aria-live="polite"></p>
+</section>
+</main>
+<footer>
+  <div class="footer-logo">BANKER<span>SIM</span></div>
+  <p>Interactive Banker's Algorithm Simulator · Operating Systems</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
